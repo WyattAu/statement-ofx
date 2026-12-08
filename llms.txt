@@ -1,10 +1,10 @@
 # statement-ofx
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> OFX bank statement adapter producing recon-kit Statements: sign-normalising, float-free amounts, zero dependencies beyond the model. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [statement-ofx](https://docs.rs/statement-ofx): v?, 
+- [statement-ofx](https://docs.rs/statement-ofx): v0.1.3, OFX bank statement adapter producing recon-kit Statements: sign-normalising, float-free amounts, zero dependencies beyond the model
 
 ## Docs
 
